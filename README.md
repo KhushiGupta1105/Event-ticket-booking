@@ -126,13 +126,3 @@ The development process involved reviewing the generated suggestions, understand
 AI assistance helped improve development efficiency and provided useful guidance during problem-solving. However, testing, code verification, and understanding the final implementation remain important responsibilities throughout the development process.
 
 The focus was on using AI as a supporting tool while developing practical full-stack development skills.
-
-## Important assessment notes
-
-- Review and test all code before submission.
-- The current UI provides registration/login, event listing/search, booking, booking history, and a basic admin create-event form.
-- The API implements admin update/delete/add-seat operations, but corresponding admin UI controls still need to be added.
-- Search API supports date and price filters; the current UI exposes text and category filters.
-- Add comprehensive automated API/database tests and capture a real test report before submission.
-- Do not submit this starter unchanged. Understand the code, improve it, run it locally, and ensure your commit history accurately reflects your work.
-
